@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: radial-gradient(circle at top right, rgba(79,156,255,.15), transparent 40%),
+                radial-gradient(circle at bottom left, rgba(34,197,94,.10), transparent 40%),
+                #0b1120;
+
+    color:white;
+    font-family:Segoe UI, sans-serif;
+}
+
+/* APP */
+.app{
+    max-width:1200px;
+    margin:auto;
+    padding:25px;
+}
+
+/* TOPBAR */
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:800;
+}
+
+.status{
+    font-size:13px;
+    color:#94a3b8;
+}
+
+/* MODE */
+.mode-wrapper{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.mode-btn{
+    padding:10px 20px;
+    border-radius:999px;
+    border:none;
+    background:#131c31;
+    color:white;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.mode-btn:hover{
+    transform:translateY(-2px);
+}
+
+.active-mode{
+    background:linear-gradient(135deg,#3b82f6,#2563eb);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+}
+
+/* CARD */
+.card{
+    background:#131c31;
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+
+/* CAMERA */
+.camera-view{
+    width:100%;
+    border-radius:15px;
+}
+
+/* RESULT */
+.label{
+    font-size:12px;
+    color:#94a3b8;
+    letter-spacing:2px;
+}
+
+.big-result{
+    font-size:80px;
+    font-weight:800;
+    color:#22c55e;
+    margin:10px 0;
+}
+
+.confidence-text{
+    color:#94a3b8;
+    margin-bottom:15px;
+}
+
+/* PROGRESS */
+.progress-bar-bg{
+    height:18px;
+    background:#0f172a;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.progress-bar-fill{
+    height:100%;
+    width:0%;
+    background:linear-gradient(90deg,#22c55e,#16a34a);
+    transition:0.3s;
+}
+
+/* INFO */
+.info-row{
+    display:flex;
+    justify-content:space-between;
+    margin-top:15px;
+}
+
+.info-row small{
+    color:#94a3b8;
+}
+
+/* TIMELINE */
+.timeline-card{
+    margin-top:20px;
+}
+
+#history{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.timeline-item{
+    display:flex;
+    justify-content:space-between;
+    padding:12px;
+    background:#1b2742;
+    border-radius:12px;
+}
+
+.empty{
+    color:#94a3b8;
+}
